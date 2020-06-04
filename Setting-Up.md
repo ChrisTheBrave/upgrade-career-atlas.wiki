@@ -2,3 +2,9 @@ I am following this guide https://blog.learningdollars.com/2019/11/29/how-to-se
 For help with what should go in .gitignore, I used this tool https://www.gitignore.io/
 
 To activate virtual enviroment, open in flask-server dir and in terminal run `source bin/activate`
+
+Realized nothing is at the address, so tried to run `python3 main.py` and got this error 
+```Traceback (most recent call last):
+  File "main.py", line 1, in <module>
+    from flask import (Flask, render_template)
+ModuleNotFoundError: No module named 'flask'```
