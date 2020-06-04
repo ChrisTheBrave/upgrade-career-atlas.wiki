@@ -1,7 +1,7 @@
 I am following this guide https://blog.learningdollars.com/2019/11/29/how-to-serve-a-reactapp-with-a-flask-server/ I used nvm to change the version of node I am using. When I tried to run pip install flask I got this error ERROR:root:code for hash md5 was not found My solution was found here https://stackoverflow.com/questions/59269208/errorrootcode-for-hash-md5-was-not-found-when-using-any-hg-mercurial-command
 For help with what should go in .gitignore, I used this tool https://www.gitignore.io/
 
-To activate virtual enviroment, open in flask-server dir and in terminal run `source bin/activate`
+To activate virtual enviroment, open in flask-server dir and in terminal run `source flask-server/bin/activate`
 
 Realized nothing is at the address, so tried to run `python3 main.py` and got this error 
 ```Traceback (most recent call last):
