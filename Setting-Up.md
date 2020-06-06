@@ -8,3 +8,15 @@ Realized nothing is at the address, so tried to run `python3 main.py` and got th
   File "main.py", line 1, in <module>
     from flask import (Flask, render_template)
 ModuleNotFoundError: No module named 'flask'`
+
+After some research, I had to re create my server files and import the correct `Flask`
+
+Start python like so
+`cd flask-server/
+$ py main.py
+$ python main.py
+$ python3 -m flask run`
+
+Then run `npm run build`
+
+Look into hot reloading later
