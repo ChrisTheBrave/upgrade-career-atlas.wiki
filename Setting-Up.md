@@ -14,7 +14,7 @@ After some research, I had to re create my server files and import the correct `
 Start python like so
 To activate virtual environment, open in root dir and in terminal run `source flask-server/bin/activate`
 cd to `flask-server` and run 
-`python main.py`
+`python3 main.py`
 `python3 -m flask run`
 
 Then in new terminal cd to react project dir
